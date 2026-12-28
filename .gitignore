@@ -67,6 +67,9 @@ sysinfo.txt
 *.unitypackage
 *.unitypackage.meta
 *.app
+*.blend1
+*.kra~
+*.~
 
 # Crashlytics generated file
 crashlytics-build.properties
